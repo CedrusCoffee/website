@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cedrus Coffee - Transformation digitale pour écoles privées</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Inter', sans-serif;
+        }
+        .bg-primary {
+            background-color: #2D5A27;
+        }
+        .text-primary {
+            color: #2D5A27;
+        }
+        .bg-secondary {
+            background-color: #A38A69;
+        }
+        .text-secondary {
+            color: #A38A69;
+        }
+        .bg-accent {
+            background-color: #D4AF37;
+        }
+        .text-accent {
+            color: #D4AF37;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(45,90,39,0.9) 0%, rgba(163,138,105,0.8) 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold text-primary flex items-center">
+                        <i class="fas fa-coffee mr-2 text-secondary"></i>
+                        <span>Cedrus Coffee</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-700 hover:text-primary transition">Nos Services</a>
+                    <a href="#process" class="text-gray-700 hover:text-primary transition">Processus</a>
+                    <a href="#about" class="text-gray-700 hover:text-primary transition">À Propos</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-primary transition">Témoignages</a>
+                    <a href="#contact" class="bg-primary text-white px-4 py-2 rounded-md hover:bg-opacity-90 transition">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-gray-700 focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <a href="#services" class="block py-2 text-gray-700 hover:text-primary transition">Nos Services</a>
+                <a href="#process" class="block py-2 text-gray-700 hover:text-primary transition">Processus</a>
+                <a href="#about" class="block py-2 text-gray-700 hover:text-primary transition">À Propos</a>
+                <a href="#testimonials" class="block py-2 text-gray-700 hover:text-primary transition">Témoignages</a>
+                <a href="#contact" class="block mt-2 bg-primary text-white px-4 py-2 rounded-md text-center hover:bg-opacity-90 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20 md:py-32">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-4">Transformez votre école avec une présence digitale qui attire et fidélise</h1>
+                <p class="text-xl mb-8">Site web élégant + outils data intelligents pour directeurs d'écoles visionnaires.</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#contact" class="bg-accent text-primary font-bold px-6 py-3 rounded-md text-center hover:bg-opacity-90 transition">Demander une démo gratuite</a>
+                    <a href="#" class="bg-white bg-opacity-20 text-white px-6 py-3 rounded-md text-center hover:bg-opacity-30 transition">Télécharger la brochure</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1472&q=80" alt="Élèves en classe" class="rounded-lg shadow-2xl max-w-md w-full">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Notre Offre</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Des solutions adaptées à chaque étape de votre transformation digitale</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Starter Digital -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 transition duration-300 card-hover">
+                    <div class="bg-primary py-4 px-6">
+                        <h3 class="text-xl font-bold text-white">🚀 Starter Digital</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-4xl font-bold text-primary mb-4">À partir de 9,999 DH</div>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Site web 5 pages (DeepSite V2)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Hébergement premium inclus</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Emails professionnels</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Formation de base</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="block w-full bg-primary text-white text-center py-3 rounded-md hover:bg-opacity-90 transition">Choisir ce package</a>
+                    </div>
+                </div>
+                
+                <!-- Growth & Retain -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 transition duration-300 card-hover transform scale-105 z-10">
+                    <div class="bg-secondary py-4 px-6">
+                        <h3 class="text-xl font-bold text-white">📈 Growth & Retain</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-4xl font-bold text-primary mb-4">À partir de 19,999 DH</div>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Tout le package Starter Digital</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Dashboard Cedrus Intelligence</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Alertes anti-churn</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Analyse des données élèves</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Support prioritaire</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="block w-full bg-secondary text-white text-center py-3 rounded-md hover:bg-opacity-90 transition">Choisir ce package</a>
+                    </div>
+                </div>
+                
+                <!-- Enterprise Full -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 transition duration-300 card-hover">
+                    <div class="bg-primary py-4 px-6">
+                        <h3 class="text-xl font-bold text-white">🏆 Enterprise Full</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-4xl font-bold text-primary mb-4">Sur devis</div>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Tout le package Growth & Retain</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Site web avancé avec fonctionnalités sur mesure</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Stratégie de contenu</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Gestion des réseaux sociaux</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Formation avancée</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="block w-full bg-primary text-white text-center py-3 rounded-md hover:bg-opacity-90 transition">Discuter avec un expert</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Comment ça marche</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Une transformation digitale simple et rapide pour votre école</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-accent bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl font-bold text-accent">1</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Diagnostic personnalisé</h3>
+                    <p class="text-gray-600">Nous analysons vos besoins spécifiques et vous proposons la solution la plus adaptée.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-accent bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl font-bold text-accent">2</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Création en 72h</h3>
+                    <p class="text-gray-600">Notre équipe travaille rapidement pour livrer votre solution digitale en un temps record.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-accent bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl font-bold text-accent">3</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Livraison et formation</h3>
+                    <p class="text-gray-600">Nous vous formons à l'utilisation de vos nouveaux outils pour une transition en douceur.</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="#contact" class="inline-block bg-primary text-white px-8 py-3 rounded-md hover:bg-opacity-90 transition">Obtenir mon diagnostic gratuit</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Élèves utilisant des tablettes" class="rounded-lg shadow-xl w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-6">À propos de Cedrus Coffee</h2>
+                    <p class="text-lg text-gray-600 mb-6">Nous aidons les écoles privées à briller en ligne et à maximiser leur rétention d'élèves grâce à des outils simples et puissants.</p>
+                    <p class="text-gray-600 mb-6">Fondée par des experts en éducation et en technologie, notre agence combine une compréhension approfondie des défis des établissements scolaires avec des solutions digitales innovantes.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="fas fa-check-circle text-accent text-xl mt-1 mr-3"></i>
+                            <span class="text-gray-700">Solutions adaptées spécifiquement aux écoles privées marocaines</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-check-circle text-accent text-xl mt-1 mr-3"></i>
+                            <span class="text-gray-700">Technologies de pointe pour une meilleure expérience utilisateur</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-check-circle text-accent text-xl mt-1 mr-3"></i>
+                            <span class="text-gray-700">Support continu et mises à jour régulières</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Ils nous font confiance</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Découvrez ce que disent les directeurs d'écoles qui ont choisi Cedrus Coffee</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="text-accent text-2xl mr-2">★</div>
+                        <div class="text-accent text-2xl mr-2">★</div>
+                        <div class="text-accent text-2xl mr-2">★</div>
+                        <div class="text-accent text-2xl mr-2">★</div>
+                        <div class="text-accent text-2xl">★</div>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Grâce à Cedrus Coffee, notre site attire 2x plus de prospects et notre taux de rétention a augmenté de 30%. Le dashboard nous permet de prendre des décisions éclairées en temps réel."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-gray-200 mr-4"></div>
+                        <div>
+                            <h4 class="font-bold text-primary">Directeur</h4>
+                            <p class="text-gray-500">École Bilingue de Tanger</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="text-accent text-2xl mr-2">★</div>
+                        <div class="text-accent text-2xl mr-2">★</div>
+                        <div class="text-accent text-2xl mr-2">★</div>
+                        <div class="text-accent text-2xl mr-2">★</div>
+                        <div class="text-accent text-2xl">★</div>
+                    </div>
+                    <p class="text-gray-600 mb-6">"La rapidité de livraison était impressionnante. En 72h, nous avions un site professionnel qui reflète parfaitement les valeurs de notre établissement. L'équipe est très réactive."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-gray-200 mr-4"></div>
+                        <div>
+                            <h4 class="font-bold text-primary">Directrice</h4>
+                            <p class="text-gray-500">École Les Petits Génies, Casablanca</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="text-accent text-2xl mr-2">★</div>
+                        <div class="text-accent text-2xl mr-2">★</div>
+                        <div class="text-accent text-2xl mr-2">★</div>
+                        <div class="text-accent text-2xl mr-2">★</div>
+                        <div class="text-accent text-2xl">★</div>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Les alertes anti-churn nous ont permis d'identifier et de résoudre des problèmes avant qu'ils n'affectent notre rétention. Un outil indispensable pour toute école sérieuse."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-gray-200 mr-4"></div>
+                        <div>
+                            <h4 class="font-bold text-primary">Directeur Administratif</h4>
+                            <p class="text-gray-500">Groupe Scolaire Al Andalous, Rabat</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Questions fréquentes</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Trouvez les réponses aux questions que vous vous posez</p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto">
+                <div class="mb-6 border-b border-gray-200 pb-6">
+                    <button class="faq-btn flex justify-between items-center w-full text-left focus:outline-none">
+                        <h3 class="text-xl font-semibold text-primary">Combien de temps pour livrer un site ?</h3>
+                        <i class="fas fa-chevron-down text-accent transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-gray-600">Nous nous engageons à livrer votre site web en 72 heures maximum après validation du projet. Pour les packages plus complexes, le délai peut être légèrement plus long, mais nous vous tiendrons informés à chaque étape.</p>
+                    </div>
+                </div>
+                
+                <div class="mb-6 border-b border-gray-200 pb-6">
+                    <button class="faq-btn flex justify-between items-center w-full text-left focus:outline-none">
+                        <h3 class="text-xl font-semibold text-primary">Vos solutions sont-elles compatibles avec les franchises ?</h3>
+                        <i class="fas fa-chevron-down text-accent transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-gray-600">Oui, totalement. Nos solutions sont conçues pour s'adapter aux exigences des franchises tout en permettant à chaque établissement de conserver son identité propre. Nous travaillons en étroite collaboration avec les sièges des franchises lorsque nécessaire.</p>
+                    </div>
+                </div>
+                
+                <div class="mb-6 border-b border-gray-200 pb-6">
+                    <button class="faq-btn flex justify-between items-center w-full text-left focus:outline-none">
+                        <h3 class="text-xl font-semibold text-primary">Proposez-vous un accompagnement après la livraison ?</h3>
+                        <i class="fas fa-chevron-down text-accent transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-gray-600">Absolument. Tous nos packages incluent une période de support post-livraison. Pour les packages Growth & Retain et Enterprise Full, nous proposons un accompagnement continu avec des mises à jour régulières et des analyses de performance.</p>
+                    </div>
+                </div>
+                
+                <div class="mb-6 border-b border-gray-200 pb-6">
+                    <button class="faq-btn flex justify-between items-center w-full text-left focus:outline-none">
+                        <h3 class="text-xl font-semibold text-primary">Pouvons-nous modifier le contenu nous-mêmes ?</h3>
+                        <i class="fas fa-chevron-down text-accent transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-gray-600">Oui, notre système DeepSite V2 inclut un back-office intuitif qui vous permet de modifier facilement le contenu de votre site sans aucune connaissance technique. Nous vous formons également à son utilisation lors de la livraison.</p>
+                    </div>
+                </div>
+                
+                <div class="mb-6 pb-6">
+                    <button class="faq-btn flex justify-between items-center w-full text-left focus:outline-none">
+                        <h3 class="text-xl font-semibold text-primary">Quelle est votre politique de confidentialité concernant les données élèves ?</h3>
+                        <i class="fas fa-chevron-down text-accent transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-gray-600">La sécurité des données est notre priorité. Toutes les données sont hébergées sur des serveurs sécurisés au Maroc, conformément à la loi 09-08 sur la protection des données personnelles. Nous ne partageons aucune information avec des tiers et mettons en place les mesures de sécurité les plus strictes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-primary text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Prêt à transformer votre école ?</h2>
+                <p class="text-xl opacity-90 max-w-2xl mx-auto">Contactez-nous pour une démonstration gratuite ou pour poser vos questions</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-xl overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/2 bg-secondary p-10 text-white">
+                        <h3 class="text-2xl font-bold mb-6">Nos coordonnées</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <i class="fas fa-envelope text-accent mt-1 mr-4"></i>
+                                <div>
+                                    <h4 class="font-bold">Email</h4>
+                                    <p>contact@cedruscoffee.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-phone-alt text-accent mt-1 mr-4"></i>
+                                <div>
+                                    <h4 class="font-bold">Téléphone</h4>
+                                    <p>+212 6 XX XX XX XX</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-map-marker-alt text-accent mt-1 mr-4"></i>
+                                <div>
+                                    <h4 class="font-bold">Adresse</h4>
+                                    <p>Casablanca, Maroc</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-10">
+                            <h4 class="font-bold mb-4">Suivez-nous</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-10 h-10 rounded-full bg-white bg-opacity-20 flex items-center justify-center hover:bg-opacity-30 transition">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 rounded-full bg-white bg-opacity-20 flex items-center justify-center hover:bg-opacity-30 transition">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 rounded-full bg-white bg-opacity-20 flex items-center justify-center hover:bg-opacity-30 transition">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="md:w-1/2 p-10">
+                        <form id="contact-form" class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-gray-700 font-medium mb-2">Nom complet</label>
+                                <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-700 font-medium mb-2">Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" required>
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-gray-700 font-medium mb-2">Téléphone</label>
+                                <input type="tel" id="phone" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" required>
+                            </div>
+                            <div>
+                                <label for="school" class="block text-gray-700 font-medium mb-2">Nom de l'école</label>
+                                <input type="text" id="school" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" required>
+                            </div>
+                            <div>
+                                <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" required></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-accent text-primary font-bold py-3 px-6 rounded-md hover:bg-opacity-90 transition">Envoyer le message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="text-2xl font-bold text-primary flex items-center">
+                        <i class="fas fa-coffee mr-2 text-secondary"></i>
+                        <span>Cedrus Coffee</span>
+                    </div>
+                    <p class="mt-2 text-gray-400">Transformation digitale pour écoles privées</p>
+                </div>
+                
+                <div class="flex flex-col items-center md:items-end">
+                    <p class="text-gray-400 mb-4">Proudly built with DeepSite v2</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2023 Cedrus Coffee. Tous droits réservés.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition">Mentions légales</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition">Politique de confidentialité</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition">Conditions générales</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // FAQ accordion
+        const faqBtns = document.querySelectorAll('.faq-btn');
+        
+        faqBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const content = btn.nextElementSibling;
+                const icon = btn.querySelector('i');
+                
+                // Toggle content
+                content.classList.toggle('hidden');
+                
+                // Rotate icon
+                if (content.classList.contains('hidden')) {
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+        
+        // Form submission
+        const contactForm = document.getElementById('contact-form');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Here you would typically send the form data to a server
+            // For this example, we'll just show an alert
+            alert('Merci pour votre message! Nous vous contacterons très rapidement.');
+            contactForm.reset();
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                
+                // Close mobile menu if open
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
